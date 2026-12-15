@@ -2,7 +2,7 @@
 
 学校の配布資料・授業支援ツールをまとめた場所です。GitHub Pagesで公開しています。
 
-公開ページ: https://aibusinesschk2024-ux.github.io/schooldrive2026/
+公開ページ: https://sworks-hd.github.io/schooldrive2026/
 
 ## フォルダ構成
 
